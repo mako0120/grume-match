@@ -8,6 +8,7 @@ export const DIARY_LEAD_SOURCES = {
   ig_story: "Instagramストーリーズ",
   ig_post: "Instagram投稿・リール",
   ig_dm: "InstagramのDM",
+  biz: "仕事用Instagramアカウント",
   google: "Google検索・マップ",
   tiktok: "TikTok",
   x: "X（旧Twitter）",
