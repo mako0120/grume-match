@@ -7,16 +7,16 @@ import "./modern.css";
 export const metadata: Metadata = {
   // Own template: diary pages must not inherit the PR OS brand suffix.
   title: {
-    default: "グルメ日誌｜大阪グルメ紹介・飲食店のInstagram PR",
+    default: "DEAI FOOD PR｜大阪の飲食店PR・掲載メディア「グルメ日誌」",
     template: "%s",
   },
   robots: {
     index: process.env.DIARY_PUBLIC_INDEX_ENABLED === "true",
     follow: process.env.DIARY_PUBLIC_INDEX_ENABLED === "true",
   },
-  description: "大阪グルメを紹介するInstagramアカウント「グルメ日誌」の公式サイト。飲食店さま向けのPR投稿を、来店・撮影・編集・投稿まで担当します。1案件から依頼でき、ご相談・お見積もりは無料です。",
+  description: "DEAI FOOD PR（デアイ・フードPR）は大阪の飲食店さま専門のSNS PRスタジオ。掲載メディアは大阪グルメアカウント「グルメ日誌」。来店・撮影・編集・投稿まで1案件から依頼でき、ご相談・お見積もりは無料です。",
   openGraph: {
-    title: "グルメ日誌｜大阪グルメ紹介・飲食店のInstagram PR",
+    title: "DEAI FOOD PR｜大阪の飲食店PR・掲載メディア「グルメ日誌」",
     description: "まだ知らない「おいしい」に、出会うきっかけを。1案件から依頼でき、ご相談は無料です。",
     siteName: DIARY_SITE_NAME,
     locale: "ja_JP",

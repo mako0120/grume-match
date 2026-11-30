@@ -6,7 +6,7 @@ import { confirmDiaryBooking } from "./actions";
 
 export const dynamic = "force-dynamic";
 export const revalidate = 0;
-export const metadata = { title: "PR訪問日時の確認｜グルメ日誌｜大阪", robots: { index: false, follow: false } };
+export const metadata = { title: "PR訪問日時の確認｜DEAI FOOD PR", robots: { index: false, follow: false } };
 
 export default async function ConfirmVisitPage({ params }: { params: Promise<{ token: string }> }) {
   const { token } = await params;
@@ -18,7 +18,7 @@ export default async function ConfirmVisitPage({ params }: { params: Promise<{ t
     .eq("proposal_token_hash", hash).eq("status", "proposed")
     .eq("inquiry_kind", "application").eq("compliance_status", "approved")
     .gt("proposal_expires_at", new Date().toISOString()).maybeSingle();
-  if (!data) return <main className="diary-thanks"><h1>この確認リンクは無効または期限切れです。</h1><p>訪問日時の確認が必要な場合は、グルメ日誌へご連絡ください。</p><Link href="/diary">トップへ戻る</Link></main>;
+  if (!data) return <main className="diary-thanks"><h1>この確認リンクは無効または期限切れです。</h1><p>訪問日時の確認が必要な場合は、DEAI FOOD PR へご連絡ください。</p><Link href="/diary">トップへ戻る</Link></main>;
   return (
     <main className="diary-form-page" style={{ maxWidth: 680, paddingTop: 60 }}>
       <span className="diary-overline">VISIT CONFIRMATION</span>
@@ -29,7 +29,7 @@ export default async function ConfirmVisitPage({ params }: { params: Promise<{ t
         <p><strong>制作内容：</strong>{data.proposed_deliverables}</p>
         <p><strong>合意予定の報酬：</strong>{Number(data.agreed_fee_yen).toLocaleString("ja-JP")}円（税込）</p>
         <p><strong>支払い：</strong>{data.payment_terms === "split_50_50" ? "案件確定時50％＋公開後7日以内50％" : "投稿公開後7日以内に全額支払い"}</p>
-        <p style={{ fontSize: 12, lineHeight: 1.9 }}>上記の訪問日時、制作内容、料金、支払い条件に同意すると、案件が正式確定しグルメ日誌に通知されます。食べログ・Googleマップ等への対価付き口コミは含まれず、InstagramではPR関係を明示します。</p>
+        <p style={{ fontSize: 12, lineHeight: 1.9 }}>上記の訪問日時、制作内容、料金、支払い条件に同意すると、案件が正式確定し DEAI FOOD PR に通知されます。食べログ・Googleマップ等への対価付き口コミは含まれず、InstagramではPR関係を明示します。</p>
         <form action={confirmDiaryBooking}>
           <input type="hidden" name="token" value={token} />
           <label style={{ display: "flex", gap: 9, alignItems: "start" }}>

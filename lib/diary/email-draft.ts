@@ -54,7 +54,7 @@ export function diaryEmailDraft(subject: string, body: string): DiaryEmailDraft 
 export function buildDiaryApplicationEmail(input: DiaryEmailDraftInput): DiaryEmailDraft {
   const restaurant = cleanMailText(input.restaurant, 100);
   const lines = [
-    "グルメ日誌 ご担当者様",
+    "DEAI FOOD PR ご担当者様",
     "",
     "Instagram PRについて、以下の内容でご相談します。",
     "",
@@ -69,12 +69,12 @@ export function buildDiaryApplicationEmail(input: DiaryEmailDraftInput): DiaryEm
     "",
     "※正式な契約は制作内容・料金・日程について双方で合意してから確定します。",
   ];
-  return diaryEmailDraft("【グルメ日誌】PRのお申込み相談：" + restaurant, lines.join("\n"));
+  return diaryEmailDraft("【DEAI FOOD PR】PRのお申込み相談：" + restaurant, lines.join("\n"));
 }
 
 export function buildDiaryConsultationEmail(): DiaryEmailDraft {
   return diaryEmailDraft(
-    "【グルメ日誌】PRについてのご相談",
-    "グルメ日誌 ご担当者様\n\nInstagram PRについて相談したいです。\n\n【店舗名】\n【ご担当者名】\n【相談内容】\n\nよろしくお願いいたします。",
+    "【DEAI FOOD PR】PRについてのご相談",
+    "DEAI FOOD PR ご担当者様\n\nInstagram PRについて相談したいです。\n\n【店舗名】\n【ご担当者名】\n【相談内容】\n\nよろしくお願いいたします。",
   );
 }

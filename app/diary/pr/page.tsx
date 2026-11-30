@@ -12,11 +12,11 @@ import { DIARY_OG_IMAGE, DIARY_SITE_NAME } from "@/lib/diary/seo";
 import "./pr.css";
 
 export const metadata: Metadata = {
-  title: "飲食店PRのご依頼｜1案件から依頼できるグルメ日誌｜大阪",
+  title: "飲食店PRのご依頼｜1案件から｜DEAI FOOD PR",
   description: "大阪の飲食店向けInstagram PR。月額契約不要・1案件ごとに依頼できます。写真フィード・動画込みPRの料金と制作内容を確認し、無料でご相談いただけます。",
   alternates: { canonical: "/diary/pr" },
   openGraph: {
-    title: "大阪の飲食店PR｜グルメ日誌",
+    title: "大阪の飲食店PR｜DEAI FOOD PR",
     description: "1案件から。訪問・撮影・編集・Instagram投稿まで。お店の魅力を丁寧にお届けします。",
     url: "/diary/pr",
     type: "website",
@@ -47,7 +47,7 @@ export default function DiaryOneOffPrPage() {
             <div className="diary-pr-hero-copy">
               <span className="diary-v2-section-label">OSAKA / RESTAURANT INSTAGRAM PR</span>
               <h1>お店の魅力を、<br /><em>次のお客様へ。</em></h1>
-              <p className="diary-pr-hero-lead">グルメ日誌｜大阪のInstagramで、お店や料理をPRしませんか？ ご依頼は<strong>1案件・1投稿から</strong>。グルメ日誌本人が、来店・撮影・編集・投稿まで対応します。</p>
+              <p className="diary-pr-hero-lead">DEAI FOOD PRの掲載メディア、大阪グルメアカウント「グルメ日誌」のInstagramで、お店や料理をPRしませんか？ ご依頼は<strong>1案件・1投稿から</strong>。グルメ日誌本人が、来店・撮影・編集・投稿まで対応します。</p>
               <div className="diary-pr-hero-actions">
                 <Link href="/diary/request?service=instagram_feed&intent=application" className="diary-v2-button diary-v2-button-accent">PRを依頼・相談する ↗</Link>
                 <a className="diary-v2-text-link" href={emailContact.gmailUrl} target="_blank" rel="noopener noreferrer">Gmailで直接相談する ↗</a>
@@ -55,7 +55,7 @@ export default function DiaryOneOffPrPage() {
               <p className="diary-pr-hero-note">相談・見積もり無料 ／ 自動契約・自動課金なし ／ 料金は事前に合意</p>
             </div>
             <div className="diary-pr-hero-poster" aria-label="PRプランの開始価格">
-              <span>GOURMET DIARY OSAKA</span>
+              <span>DEAI FOOD PR</span>
               <strong>一投稿に、<br />お店らしさを。</strong>
               <div><small>PHOTO FEED / 1 POST</small><b>{photo}</b><small>税込・基本料金</small></div>
             </div>

@@ -7,11 +7,11 @@ export function DiaryHeader({ active = "home" }: { active?: "home" | "services" 
       <a className="diary-v2-skip" href="#diary-main">本文へスキップ</a>
       <header className="diary-v2-header">
         <div className="diary-v2-header-inner">
-          <Link className="diary-v2-brand" href="/diary" aria-label="グルメ日誌｜大阪 トップページ">
-            <span className="diary-v2-brand-symbol" aria-hidden="true">食</span>
-            <span>グルメ日誌 <small>GOURMET DIARY / OSAKA</small></span>
+          <Link className="diary-v2-brand" href="/diary" aria-label="DEAI FOOD PR トップページ">
+            <span className="diary-v2-brand-symbol" aria-hidden="true">D</span>
+            <span>DEAI FOOD PR <small>掲載メディア：グルメ日誌</small></span>
           </Link>
-          <nav className="diary-v2-nav" aria-label="グルメ日誌サイトメニュー">
+          <nav className="diary-v2-nav" aria-label="DEAI FOOD PR サイトメニュー">
             <Link href="/diary/pr">PRのご依頼</Link>
             <Link href="/diary#work">Instagram実績</Link>
             <Link href="/diary/services" aria-current={active === "services" ? "page" : undefined}>プランと料金</Link>
