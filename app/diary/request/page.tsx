@@ -11,11 +11,11 @@ import { currentDiaryPricing, formatDiaryYen, videoIncludedPriceForFollowers } f
 export const dynamic = "force-dynamic";
 
 export const metadata = {
-  title: "無料相談・PR申込み｜グルメ日誌｜大阪",
-  description: "グルメ日誌へのInstagram PR相談・1案件ごとのお申し込み。Gmailから無料相談、内容が決まったら店舗情報を入力して申込みメールを作成できます。",
+  title: "無料相談・PR申込み｜DEAI FOOD PR",
+  description: "DEAI FOOD PR（掲載メディア：グルメ日誌）へのInstagram PR相談・1案件ごとのお申し込み。Gmailから無料相談、内容が決まったら店舗情報を入力して申込みメールを作成できます。",
   alternates: { canonical: "/diary/request" },
   openGraph: {
-    title: "無料相談・PRのお申し込み｜グルメ日誌｜大阪",
+    title: "無料相談・PRのお申し込み｜DEAI FOOD PR",
     description: "大阪の飲食店PRを無料で相談。料金や来店日程の質問だけでも大丈夫です。",
     url: "/diary/request",
     type: "website",
@@ -63,7 +63,7 @@ export default async function DiaryRequestPage({ searchParams }: { searchParams:
         <DiaryInquiryForm enabled={enabled} netlifyEnabled={netlifyEnabled} initialService={initialService} initialKind={initialKind} initialGoal={goalLabel} photoFeedPriceYen={price.amountYen} videoPackageStartYen={videoIncludedPriceForFollowers(price.followers)} />
         <p className="diary-form-aside">{acceptingForm ? "送信いただいた情報はご相談・お見積もり・返信のために利用します。" : "メール下書きの作成中、入力内容は当サイトのサーバーへ送信されません。Gmailなどのメールアプリで送信を確定してください。"}<Link href="/legal/privacy">プライバシーポリシー</Link>をご確認ください。</p>
         <footer className="diary-footer diary-form-footer">
-          <Link href="/diary">← グルメ日誌 トップへ戻る</Link>
+          <Link href="/diary">← DEAI FOOD PR トップへ戻る</Link>
           <Link href="/diary/policy">案件受注ポリシー</Link>
         </footer>
       </main>

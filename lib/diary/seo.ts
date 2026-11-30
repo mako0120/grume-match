@@ -1,16 +1,20 @@
-// Search and social metadata for the public グルメ日誌 PR pages.
+// Search and social metadata for the public DEAI FOOD PR pages.
+// DEAI FOOD PR is the B2B studio; グルメ日誌 (@grunavi_diary) is the media it publishes on.
 // Indexing itself stays behind DIARY_PUBLIC_INDEX_ENABLED (app/diary/layout.tsx).
 
-export const DIARY_SITE_NAME = "グルメ日誌｜大阪";
+export const DIARY_SITE_NAME = "DEAI FOOD PR";
 /** Names people search for, so Google ties them to this site. */
-export const DIARY_ALTERNATE_NAMES = ["グルメ日誌", "グルメ日誌 大阪", "grunavi_diary"];
+export const DIARY_ALTERNATE_NAMES = ["DEAI FOOD PR", "デアイ・フードPR", "deai_foodpr"];
 
+/** The media account (proof of reach, post examples). */
 export const DIARY_INSTAGRAM_URL = "https://www.instagram.com/grunavi_diary/";
+/** The business account restaurants contact (DMs, inquiries). */
+export const DIARY_BUSINESS_INSTAGRAM_URL = "https://www.instagram.com/deai_foodpr/";
 export const DIARY_OG_IMAGE = {
   url: "/diary/og.png",
   width: 1200,
   height: 630,
-  alt: "グルメ日誌｜大阪 — 大阪の飲食店PR・Instagram撮影。1案件から依頼OK、ご相談・お見積もり無料",
+  alt: "DEAI FOOD PR — 大阪の飲食店PR。掲載メディアはグルメ日誌。1案件から依頼OK、ご相談・お見積もり無料",
 };
 
 /** Shown in the top-page FAQ and sent to Google as FAQPage data, from one list. */
@@ -60,8 +64,8 @@ export function diaryStructuredData(origin: string | null, photoFeedPriceYen: nu
         alternateName: DIARY_ALTERNATE_NAMES,
         url: at("/diary"),
         logo: at(DIARY_OG_IMAGE.url),
-        sameAs: [DIARY_INSTAGRAM_URL],
-        description: "大阪グルメを紹介するInstagramアカウント。飲食店のPR投稿を、来店・撮影・編集・投稿まで本人が担当します。",
+        sameAs: [DIARY_BUSINESS_INSTAGRAM_URL],
+        description: "大阪の飲食店のためのSNS PRスタジオ。運営する大阪グルメアカウント「グルメ日誌」で、来店・撮影・編集・投稿まで担当します。",
       },
       {
         "@type": "Service",
@@ -87,9 +91,9 @@ export function diaryStructuredData(origin: string | null, photoFeedPriceYen: nu
         })),
       },
       {
-        // Lets Google show "グルメ日誌" as the site name in results.
+        // Lets Google show "DEAI FOOD PR" as the site name in results.
         "@type": "WebSite",
-        name: "グルメ日誌",
+        name: DIARY_SITE_NAME,
         alternateName: DIARY_ALTERNATE_NAMES,
         url: at("/diary"),
         inLanguage: "ja",

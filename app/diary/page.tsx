@@ -9,7 +9,7 @@ import { DIARY_FAQS, diarySiteOrigin, diaryStructuredData, toJsonLd } from "@/li
 
 export const metadata: Metadata = {
   // absolute: a layout default title would still get the root PR OS suffix.
-  title: { absolute: "グルメ日誌｜大阪グルメ紹介・飲食店のInstagram PR" },
+  title: { absolute: "DEAI FOOD PR｜大阪の飲食店PR・掲載メディア「グルメ日誌」" },
   alternates: { canonical: "/diary" },
 };
 
@@ -72,20 +72,20 @@ export default function DiaryHomePage() {
           <div className="diary-v2-hero-inner">
             <div className="diary-v2-hero-copy">
               <span className="diary-v2-eyebrow"><span aria-hidden="true" className="diary-v2-spark" /> OSAKA × GOURMET × STORYTELLING</span>
-              <h1 id="diary-v2-hero-heading"><span className="diary-v2-hero-kicker">大阪グルメ紹介アカウント「グルメ日誌」</span>まだ知らない<br /><span>「おいしい」</span>を、<br />次の出会いへ。</h1>
-              <p className="diary-v2-hero-lead">大阪の飲食店向けInstagram PR。グルメ日誌本人が来店し、撮影・編集・投稿まで対応します。写真フィードは1投稿{formatDiaryYen(price.amountYen)}（税込）から。新メニューも、お店ならではの魅力も、丁寧に届けます。</p>
+              <h1 id="diary-v2-hero-heading"><span className="diary-v2-hero-kicker">大阪の飲食店PR「DEAI FOOD PR」</span>まだ知らない<br /><span>「おいしい」</span>を、<br />次の出会いへ。</h1>
+              <p className="diary-v2-hero-lead">大阪の飲食店さま専門のInstagram PR。掲載メディアは大阪グルメアカウント「グルメ日誌」。グルメ日誌本人が来店し、撮影・編集・投稿まで対応します。写真フィードは1投稿{formatDiaryYen(price.amountYen)}（税込）から。新メニューも、お店ならではの魅力も、丁寧に届けます。</p>
               <div className="diary-v2-hero-actions">
                 <Link className="diary-v2-button diary-v2-button-accent" href="/diary/pr">1案件からのPR依頼はこちら <span aria-hidden="true">↗</span></Link>
-                <a className="diary-v2-text-link" href="https://www.instagram.com/grunavi_diary/" target="_blank" rel="noopener noreferrer">Instagramを見る <span aria-hidden="true">↗</span></a>
+                <a className="diary-v2-text-link" href="https://www.instagram.com/grunavi_diary/" target="_blank" rel="noopener noreferrer">グルメ日誌のInstagramを見る <span aria-hidden="true">↗</span></a>
               </div>
               <div className="diary-v2-hero-promise"><span aria-hidden="true">✳</span> グルメ日誌本人が直接対応 <span aria-hidden="true">·</span> 相談・見積もり無料</div>
               <div className="diary-hero-trust" aria-label="ご依頼前の安心ポイント"><span>内容・費用は事前に合意</span><span>お客様のプライバシーに配慮</span><span>公開後の後払い</span></div>
             </div>
-            <div className="diary-v2-poster" aria-label="グルメ日誌 大阪のブランドビジュアル">
+            <div className="diary-v2-poster" aria-label="DEAI FOOD PR のブランドビジュアル">
               <span className="diary-v2-poster-top">A GOOD MEAL, A GOOD STORY. <span>001 / OSAKA</span></span>
               <div className="diary-v2-poster-disc" aria-hidden="true" />
               <div className="diary-v2-poster-text" aria-hidden="true"><span>出会って、</span><strong>おいしい。</strong></div>
-              <div className="diary-v2-poster-bottom"><span>GOURMET<br />DIARY</span><span>NOT JUST A PHOTO.<br />A REASON TO VISIT.</span></div>
+              <div className="diary-v2-poster-bottom"><span>DEAI<br />FOOD PR</span><span>NOT JUST A PHOTO.<br />A REASON TO VISIT.</span></div>
             </div>
             <div className="diary-v2-hero-edge" aria-hidden="true">SCROLL TO EXPLORE ↓</div>
           </div>
@@ -227,7 +227,7 @@ export default function DiaryHomePage() {
           </div>
         </section>
       </main>
-      <footer className="diary-v2-footer"><div className="diary-v2-container"><div><Link href="/diary" className="diary-v2-footer-logo">グルメ日誌 <small>OSAKA</small></Link><p>まだ知らない「おいしい」に、出会うきっかけを。</p></div><nav aria-label="フッター"><a href="https://www.instagram.com/grunavi_diary/" target="_blank" rel="noopener noreferrer">INSTAGRAM ↗</a><Link href="/diary/services">サービスと料金</Link><Link href="/legal/privacy">プライバシー</Link><Link href="/legal/operator">運営者情報</Link><Link href="/diary/policy">受注ポリシー</Link></nav><span>© 2026 GOURMET DIARY OSAKA</span></div></footer>
+      <footer className="diary-v2-footer"><div className="diary-v2-container"><div><Link href="/diary" className="diary-v2-footer-logo">DEAI FOOD PR <small>掲載メディア：グルメ日誌</small></Link><p>まだ知らない「おいしい」に、出会うきっかけを。</p></div><nav aria-label="フッター"><a href="https://www.instagram.com/deai_foodpr/" target="_blank" rel="noopener noreferrer">INSTAGRAM（ご相談）↗</a><a href="https://www.instagram.com/grunavi_diary/" target="_blank" rel="noopener noreferrer">グルメ日誌 ↗</a><Link href="/diary/services">サービスと料金</Link><Link href="/legal/privacy">プライバシー</Link><Link href="/legal/operator">運営者情報</Link><Link href="/diary/policy">受注ポリシー</Link></nav><span>© 2026 DEAI FOOD PR</span></div></footer>
       <DiaryMobileCTA />
     </div>
   );

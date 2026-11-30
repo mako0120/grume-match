@@ -7,7 +7,7 @@ const read = (path) => readFileSync(new URL("../" + path, import.meta.url), "utf
 
 test("DM fallback provides useful copy-ready text without personal details or fees", () => {
   const text = buildDiaryDmTemplate();
-  assert.match(text, /グルメ日誌様/);
+  assert.match(text, /DEAI FOOD PR ご担当者様/);
   assert.match(text, /【店舗名】/);
   assert.match(text, /【紹介したいメニュー】/);
   assert.match(text, /【ご希望の来店時期】/);

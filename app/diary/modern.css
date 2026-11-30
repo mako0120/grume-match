@@ -29,9 +29,9 @@
 .diary-v2-skip:focus { top: 12px; }
 .diary-v2-header { position: sticky; top: 0; z-index: 45; border-bottom: 1px solid #e6e5de; background: rgba(250,249,245,.96); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); }
 .diary-v2-header-inner { width: min(1340px, calc(100% - 56px)); min-height: 85px; margin: auto; display: flex; align-items: center; justify-content: space-between; gap: 25px; }
-.diary-v2-brand { display: inline-flex; align-items: center; gap: 13px; flex-shrink: 0; color: var(--v2-ink); font-size: 19px; font-weight: 900; line-height: 1.12; letter-spacing: -.07em; }
+.diary-v2-brand { display: inline-flex; align-items: center; gap: 13px; flex-shrink: 0; color: var(--v2-ink); font-size: 19px; font-weight: 900; line-height: 1.12; letter-spacing: -.01em; }
 .diary-v2-brand small { display: block; font-size: 8px; margin-top: 5px; letter-spacing: .16em; color: #69756b; font-weight: 800; }
-.diary-v2-brand-symbol { width: 43px; height: 43px; background: var(--v2-dark); border-radius: 50%; color: #f9f2e9; display: grid; place-items: center; font-family: serif; font-size: 23px; letter-spacing: 0; }
+.diary-v2-brand-symbol { width: 43px; height: 43px; background: var(--v2-dark); border-radius: 50%; color: #f0ad84; display: grid; place-items: center; font-family: serif; font-size: 23px; letter-spacing: 0; }
 .diary-v2-nav { display: flex; gap: clamp(14px,2.3vw,36px); align-items: center; }
 .diary-v2-nav a { color: #405147; font-size: 12px; font-weight: 800; white-space: nowrap; transition: color .2s; }
 .diary-v2-nav a:hover, .diary-v2-nav a[aria-current=page] { color: #bf633e; }
@@ -170,7 +170,7 @@
 .diary-v2-end-actions { display: flex; gap: 28px; align-items: center; flex-wrap: wrap; margin-top: 36px; }
 .diary-v2-footer { background: #0f1e18; color: #faf7ee; border-top: 1px solid #ffffff17; }
 .diary-v2-footer > div { display: grid; grid-template-columns: 1fr auto; column-gap: 45px; row-gap: 32px; padding-block: 55px 34px; }
-.diary-v2-footer-logo { font-size: 23px; color: #faf7ee; font-weight: 900; letter-spacing: -.08em; }
+.diary-v2-footer-logo { font-size: 23px; color: #faf7ee; font-weight: 900; letter-spacing: -.01em; }
 .diary-v2-footer-logo small { font-size: 10px; letter-spacing: .25em; margin-left: 6px; }
 .diary-v2-footer p { font-size: 11px; margin-top: 13px; color: #a7b8ab; }
 .diary-v2-footer nav { display: flex; gap: 17px 25px; flex-wrap: wrap; max-width: 420px; justify-content: flex-end; align-items: start; font-size: 11px; font-weight: 750; color: #b8c9bb; }

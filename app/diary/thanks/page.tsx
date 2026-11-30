@@ -7,7 +7,7 @@ export default function DiaryThanksPage() {
       <div aria-hidden="true" className="diary-thanks-mark">✓</div>
       <h1>お問い合わせ<br /><em>ありがとうございます。</em></h1>
       <p>内容を確認のうえ、ご連絡いたします。返信まで少々お時間をいただく場合がございます。</p>
-      <Link className="diary-button diary-button-primary" href="/diary">グルメ日誌のトップへ戻る ↗</Link>
+      <Link className="diary-button diary-button-primary" href="/diary">DEAI FOOD PR のトップへ戻る ↗</Link>
     </main>
   );
 }

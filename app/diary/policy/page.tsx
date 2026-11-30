@@ -2,11 +2,11 @@ import Link from "next/link";
 import { DIARY_OG_IMAGE, DIARY_SITE_NAME } from "@/lib/diary/seo";
 
 export const metadata = {
-  title: "案件受注ポリシー｜グルメ日誌｜大阪",
-  description: "グルメ日誌｜大阪のPR制作方針。広告表示を明確にし、店内のお客様やスタッフのプライバシーに配慮して撮影・編集・公開します。",
+  title: "案件受注ポリシー｜DEAI FOOD PR",
+  description: "DEAI FOOD PR（掲載メディア：グルメ日誌）のPR制作方針。広告表示を明確にし、店内のお客様やスタッフのプライバシーに配慮して撮影・編集・公開します。",
   alternates: { canonical: "/diary/policy" },
   openGraph: {
-    title: "PR制作のポリシー｜グルメ日誌｜大阪",
+    title: "PR制作のポリシー｜DEAI FOOD PR",
     description: "PR表記を明確にし、店内のお客様やスタッフのプライバシーに配慮して撮影・公開します。",
     url: "/diary/policy",
     type: "website",
@@ -19,11 +19,11 @@ export const metadata = {
 export default function DiaryPolicyPage() {
   return (
     <main className="diary-form-page">
-      <Link className="diary-back" href="/diary">← グルメ日誌へ戻る</Link>
+      <Link className="diary-back" href="/diary">← DEAI FOOD PR へ戻る</Link>
       <div className="diary-form-head">
         <span className="diary-overline">OUR COMMITMENT</span>
         <h1>おいしいを届ける前に、<br /><em>信頼を守る。</em></h1>
-        <p>グルメ日誌｜大阪は、法令と各媒体のルールを尊重し、発信者の率直な感想を大切にします。報酬額にかかわらず、下記の禁止条件がある案件は受け付けません。</p>
+        <p>DEAI FOOD PR と掲載メディア「グルメ日誌」は、法令と各媒体のルールを尊重し、発信者の率直な感想を大切にします。報酬額にかかわらず、下記の禁止条件がある案件は受け付けません。</p>
       </div>
       <article className="diary-inquiry-form" style={{ lineHeight: 2, color: "#41463d" }}>
         <section>

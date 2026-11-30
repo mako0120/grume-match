@@ -8,10 +8,10 @@ const read = (path) => readFile(path, "utf8");
 test("diary titles use their own template, never the PR OS brand", async () => {
   const layout = await read("app/diary/layout.tsx");
   assert.match(layout, /template: "%s"/);
-  assert.match(layout, /default: "グルメ日誌｜大阪グルメ紹介・飲食店のInstagram PR"/);
+  assert.match(layout, /default: "DEAI FOOD PR｜大阪の飲食店PR・掲載メディア「グルメ日誌」"/);
   assert.doesNotMatch(layout, /GOURMET DIARY PR OS/);
   const home = await read("app/diary/page.tsx");
-  assert.match(home, /title: \{ absolute: "グルメ日誌｜大阪グルメ紹介・飲食店のInstagram PR" \}/);
+  assert.match(home, /title: \{ absolute: "DEAI FOOD PR｜大阪の飲食店PR・掲載メディア「グルメ日誌」" \}/);
   // Indexing stays behind its own launch flag.
   assert.match(layout, /index: process\.env\.DIARY_PUBLIC_INDEX_ENABLED === "true"/);
 });
@@ -44,7 +44,7 @@ test("structured data states only facts shown on the page", () => {
   const data = diaryStructuredData(origin, 8000);
   const [org, service] = data["@graph"];
   assert.equal(org["@type"], "Organization");
-  assert.deepEqual(org.sameAs, ["https://www.instagram.com/grunavi_diary/"]);
+  assert.deepEqual(org.sameAs, ["https://www.instagram.com/deai_foodpr/"]);
   assert.equal(service.areaServed.name, "大阪府");
   assert.equal(service.offers.price, 8000);
   assert.equal(service.offers.priceCurrency, "JPY");
@@ -79,12 +79,12 @@ test("the FAQ shown on the page and the FAQ sent to Google come from one list", 
 test("services, request and policy pages share their own title and image", async () => {
   for (const path of ["app/diary/services/page.tsx", "app/diary/request/page.tsx", "app/diary/policy/page.tsx"]) {
     const source = await read(path);
-    assert.match(source, /openGraph: \{\n    title: "[^"]+｜グルメ日誌｜大阪"/, path);
+    assert.match(source, /openGraph: \{\n    title: "[^"]+｜DEAI FOOD PR"/, path);
     assert.match(source, /images: \[DIARY_OG_IMAGE\]/, path);
   }
 });
 
-test("every Instagram link points at the real account @grunavi_diary", async () => {
+test("Instagram links point at real accounts (@grunavi_diary media, @deai_foodpr contact)", async () => {
   const { readdir } = await import("node:fs/promises");
   // The old, non-existent handle sent visitors to "Profile isn't available".
   const stale = [];
@@ -100,13 +100,16 @@ test("every Instagram link points at the real account @grunavi_diary", async () 
   assert.match(home, /instagram\.com\/grunavi_diary\//);
 });
 
-test("search for 大阪グルメ紹介 or the account name finds this site", async () => {
+test("search for DEAI FOOD PR finds this site, with グルメ日誌 as its media", async () => {
   const home = await readFile("app/diary/page.tsx", "utf8");
-  assert.match(home, /title: \{ absolute: "グルメ日誌｜大阪グルメ紹介[^"]*" \}/);
-  assert.match(home, /<h1 id="diary-v2-hero-heading"><span className="diary-v2-hero-kicker">大阪グルメ紹介アカウント「グルメ日誌」<\/span>/);
+  assert.match(home, /title: \{ absolute: "DEAI FOOD PR｜[^"]*グルメ日誌[^"]*" \}/);
+  assert.match(home, /<h1 id="diary-v2-hero-heading"><span className="diary-v2-hero-kicker">大阪の飲食店PR「DEAI FOOD PR」<\/span>/);
   const graph = diaryStructuredData("https://example.netlify.app", 8000)["@graph"];
   const site = graph.find((node) => node["@type"] === "WebSite");
-  assert.equal(site.name, "グルメ日誌");
-  assert.ok(site.alternateName.includes("grunavi_diary"));
-  assert.ok(graph[0].alternateName.includes("グルメ日誌"));
+  assert.equal(site.name, "DEAI FOOD PR");
+  assert.ok(site.alternateName.includes("deai_foodpr"));
+  assert.ok(graph[0].alternateName.includes("デアイ・フードPR"));
+  // Restaurants contact the business account; the media account stays the proof.
+  assert.deepEqual(graph[0].sameAs, ["https://www.instagram.com/deai_foodpr/"]);
+  assert.match(home, /instagram\.com\/grunavi_diary\//);
 });
